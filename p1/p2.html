@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Practice man</title>
+          <style>
+           .container{
+           display:flex;
+           justify-content: center;
+           align-items: center;
+          height:100vh;
+           gap:20px;
+
+
+            
+           }
+           .title{
+            font-size:21px;
+            font-weight:bold;
+            margin-bottom:10px;
+           }
+           .rupee{
+            font-size:42px;
+            font-weight:bold;
+            
+           }
+
+           .d1{
+            flex:1;
+            max-width: 400px;
+            background-color: #f2f2f2;
+            padding:20px;
+            text-align: center;
+            
+
+           }
+
+           .word{
+            list-style-type:none;
+            padding:0;
+            margin:0;
+            
+           }
+           .word li{
+            margin-bottom:20px;
+           }
+
+           button{
+            padding:10px;
+            background-color:#ff6600;
+            border-radius: 10px;
+            color:white;
+            border-style: none;
+           }
+
+           @media(max-width:875px)
+           {
+            .container{
+                flex-direction: column;
+                height:100%;
+            }
+           }
+          
+          </style>
+    </head>
+      <body>
+        <div class="container">
+          <div class="d1">
+          <div class="title">Basis</div>
+          <div class="rupee">$ 11.99/month</div>
+          <ul class="word">
+            <li>&#9989 10GB storage</li>
+            <li>&#9989 1 user</li>
+            <li>&#9991;support</li>
+            <button>Sign up</button>
+          </ul>
+           </div>
+
+           <div class="d1">
+            <div class="title">Standard</div>
+            <div class="rupee">$ 21.99/month</div>
+            <ul class="word">
+              <li>&#9989 50GB storage</li>
+              <li>&#9989 100 user</li>
+              <li>&#9991;support</li>
+              <button>Sign up</button>
+            </ul>
+             </div>
+
+             <div class="d1">
+                <div class="title">Advanced</div>
+                <div class="rupee">$ 31.99/month</div>
+                <ul class="word">
+                  <li>&#9989 100GB storage</li>
+                  <li>&#9989 1000 user</li>
+                  <li>&#9991;support</li>
+                  <button>Sign up</button>
+                </ul>
+                 </div>
+          </div>
+      </body>
+</html>

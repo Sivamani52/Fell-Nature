@@ -1,0 +1,125 @@
+body{
+    background-color: black;
+    color:white;
+}
+ul{
+    background-color:#FBD1D1;
+    padding:0px;
+    margin:0px;
+
+    height:40px;
+    
+    
+}
+li{
+    display: inline;
+    float:left;
+    margin-right:10px;
+
+}
+li a {
+    display: block;
+    color: black;
+    padding:11px 10px;
+    text-decoration: none;
+  }
+.active{
+   
+ background-color: green;
+       
+}
+
+.border1{
+         margin-top:50px;
+}
+.pic1 {
+        height:200px;
+        width:200px;
+        border:solid; 
+        background-image: url("./pexels-stefanstefancik-91216.jpg");
+        background-size: cover;
+        float:left;
+
+    }
+
+
+
+.im1{
+
+    height:200px;
+    width:300px;
+    text-align: center;
+    overflow:auto;
+    margin-left:20px;
+    float:left;
+
+}
+.im2{
+
+    height:200px;
+    width:300px;
+    text-align: center;
+    overflow:auto;
+    margin-left:20px;
+}
+
+
+.pic2 {
+    height:200px;
+    width:200px;
+    border:solid;
+    background-image: url("./wp12550811-4k-ships-wallpapers.jpg");
+    background-size: cover;
+    margin-left:100px;
+    float:left;
+
+}
+
+
+.border2{
+    margin-top:50px;
+    height:50px;
+    width:100%;
+    background-color: green;;
+}
+
+.pic3 {
+    height:200px;
+    width:200px;
+    border:solid; 
+    background-image: url("./liam-pozz-efOgkiiCdqU-unsplash.jpg");
+    background-size: cover;
+    float:left;
+   
+
+}
+
+
+.pic4 {
+    height:200px;
+    width:200px;
+    border:solid; 
+    background-image: url("./matthew-fassnacht-eBbRSsV4JqU-unsplash.jpg");
+    background-size: cover;
+    margin-left:100px;
+      float:left;
+}
+.pic5 {
+    height:200px;
+    width:200px;
+    border:solid; 
+    background-image: url("./exoplanet_atmosphere_clouds_stars_101205_1280x720.jpg");
+    background-size: cover;
+    float:left;
+   
+
+}
+.pic6 {
+    height:200px;
+    width:200px;
+    border:solid; 
+    background-image: url("./pexels-iriser-1366957.jpg");
+    background-size: cover;
+    margin-left:100px;
+      float:left;
+}
